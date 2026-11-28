@@ -16,6 +16,8 @@ CREATE TABLE project_snapshots (
     sr_no_source             INTEGER NOT NULL,
     source_document          TEXT NOT NULL,
     snapshot_date             DATE NOT NULL,
+    source_pdf_filename       TEXT,
+    source_pdf_report_date    DATE,
     status                   TEXT NOT NULL,       -- Under Implementation | Completed & PCC/PCOD Issued
                                                     -- | Awarded But Not Started | Balance For Award
     canonical_project_id      TEXT,                 -- nullable until matched
@@ -36,6 +38,12 @@ CREATE TABLE project_snapshots (
     has_multiple_locations     BOOLEAN DEFAULT 0,
     location_mentions_count    INTEGER DEFAULT 0,
     ingested_at                TEXT NOT NULL,
+    lat_start                  REAL,
+    lng_start                  REAL,
+    lat_end                    REAL,
+    lng_end                    REAL,
+    geocode_method             TEXT,
+    geocode_confidence         TEXT,
     FOREIGN KEY (canonical_project_id) REFERENCES canonical_projects(canonical_project_id)
 );
 
