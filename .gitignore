@@ -3,3 +3,10 @@ __pycache__/
 *.pyc
 .pytest_cache/
 data/raw/*.pdf
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+.env
+.env.local
+frontend/.env
+frontend/.env.local

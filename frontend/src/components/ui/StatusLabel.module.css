@@ -1,0 +1,62 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 8px;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  line-height: 1.4;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-ink-secondary);
+}
+
+.marker {
+  width: 7px;
+  height: 7px;
+  flex-shrink: 0;
+}
+
+.mapped {
+  background: var(--color-forest-tint);
+  border-color: var(--color-forest-border);
+  color: var(--color-forest);
+}
+
+.mapped .marker {
+  background: var(--color-forest);
+  border-radius: 50%;
+}
+
+.unplaced {
+  background: var(--color-rust-tint);
+  border-color: var(--color-rust-border);
+  color: var(--color-rust);
+}
+
+.unplaced .marker {
+  background: var(--color-rust);
+  border-radius: 0;
+}
+
+.flagged {
+  background: var(--color-gold-tint);
+  border-color: var(--color-gold-border);
+  color: var(--color-gold);
+}
+
+.flagged .marker {
+  background: var(--color-gold-accent);
+  transform: rotate(45deg);
+}
+
+.neutral {
+  background: var(--color-surface);
+  border-color: var(--color-border);
+  color: var(--color-ink-secondary);
+}
+
+.neutral .marker {
+  background: var(--color-ink-muted);
+  border-radius: 50%;
+}

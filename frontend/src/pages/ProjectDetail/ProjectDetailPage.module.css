@@ -1,0 +1,125 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.recordSheet {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-strong);
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.recordHeader {
+  border-bottom: 3px double var(--color-border-strong);
+  padding-bottom: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.idStrip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--color-ink-muted);
+}
+
+.nhTag {
+  background: var(--color-ink);
+  color: var(--color-surface);
+  padding: 2px 8px;
+  font-weight: 600;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-6);
+}
+
+.sectionTitle {
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-ink-muted);
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: var(--space-1);
+  margin-bottom: var(--space-3);
+}
+
+.kvTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+}
+
+.kvTable tr {
+  border-bottom: 1px dashed var(--color-border-subtle);
+}
+
+.kvTable th {
+  text-align: left;
+  padding: 0.5rem 0.75rem 0.5rem 0;
+  color: var(--color-ink-muted);
+  font-weight: 600;
+  width: 165px;
+  vertical-align: top;
+}
+
+.kvTable td {
+  padding: 0.5rem 0;
+  color: var(--color-ink);
+  word-break: break-word;
+}
+
+.missing {
+  color: var(--color-ink-muted);
+  font-style: italic;
+}
+
+.caveatBox {
+  background: var(--color-paper);
+  border: 1px solid var(--color-border);
+  padding: var(--space-4);
+  font-size: var(--text-sm);
+  color: var(--color-ink-secondary);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  font-size: var(--text-sm);
+}
+
+.actions a {
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 820px) {
+  .recordSheet {
+    padding: var(--space-4);
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .kvTable th {
+    width: 130px;
+  }
+}

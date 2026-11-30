@@ -1,0 +1,30 @@
+.main {
+  flex: 1;
+  width: 100%;
+}
+
+.contained {
+  max-width: var(--container-editorial);
+  margin: 0 auto;
+  padding: var(--space-8) var(--space-5);
+}
+
+.wide {
+  max-width: var(--container-wide);
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-5);
+}
+
+.full {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .contained {
+    padding: var(--space-5) var(--space-4);
+  }
+
+  .wide {
+    padding: var(--space-4) var(--space-3);
+  }
+}
