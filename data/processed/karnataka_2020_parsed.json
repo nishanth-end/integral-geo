@@ -1,0 +1,1784 @@
+[
+  {
+    "snapshot_key": "PCC20-29-2020-06-26",
+    "sr_no_source": 29,
+    "source_document": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_filename": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Completed & PCC / PCOD Issued",
+    "project_name_raw": "4L of Belgaum - Maharashtra Border from km. 515.00 to km. 592.24 of Old NH- 04",
+    "corridor_name": "4L of Belgaum - Maharashtra Border from km. 515.00 to km. 592.24 of Old NH- 04",
+    "nh_number": "NH-48",
+    "nh_numbers": [
+      "NH-48"
+    ],
+    "total_length_km": 77.0,
+    "chainage_start_km": 515.0,
+    "chainage_end_km": 592.24,
+    "appointed_date_contractor": "20-Jun-2002",
+    "end_date_contract": "20-Nov-2004",
+    "concessionaire_or_contractor": "1-Punj lloyd,2-IL&FS,3- ITNL",
+    "dpr_name": null,
+    "entity_role": "concessionaire",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "PCC20-30-2020-06-26",
+    "sr_no_source": 30,
+    "source_document": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_filename": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Completed & PCC / PCOD Issued",
+    "project_name_raw": "Six laning of Belgaum - Dharwad section of NH-4 from km 433.00 to km 515.00",
+    "corridor_name": "Six laning of Belgaum - Dharwad section of NH-4 from km 433.00 to km 515.00",
+    "nh_number": "NH-48",
+    "nh_numbers": [
+      "NH-48"
+    ],
+    "total_length_km": 79.0,
+    "chainage_start_km": 433.0,
+    "chainage_end_km": 515.0,
+    "appointed_date_contractor": "04-May-2011",
+    "end_date_contract": "17-Feb-2020",
+    "concessionaire_or_contractor": "Ashoka Buildcon Ltd",
+    "dpr_name": null,
+    "entity_role": "concessionaire",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "PCC20-31-2020-06-26",
+    "sr_no_source": 31,
+    "source_document": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_filename": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Completed & PCC / PCOD Issued",
+    "project_name_raw": "Four laning of Belgaum - Dharwad section of NH-4 from km 433.00 to km 495.00",
+    "corridor_name": "Four laning of Belgaum - Dharwad section of NH-4 from km 433.00 to km 495.00",
+    "nh_number": "NH-48",
+    "nh_numbers": [
+      "NH-48"
+    ],
+    "total_length_km": 62.0,
+    "chainage_start_km": 433.0,
+    "chainage_end_km": 495.0,
+    "appointed_date_contractor": "12-Apr-2002",
+    "end_date_contract": "10-Jun-2007",
+    "concessionaire_or_contractor": "Sunway Construction Ltd.",
+    "dpr_name": null,
+    "entity_role": "concessionaire",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "PCC20-32-2020-06-26",
+    "sr_no_source": 32,
+    "source_document": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_filename": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Completed & PCC / PCOD Issued",
+    "project_name_raw": "Four Laning of Haveri - Hubli section of NH-4 from km. 340.00 to km. 404.00",
+    "corridor_name": "Four Laning of Haveri - Hubli section of NH-4 from km. 340.00 to km. 404.00",
+    "nh_number": "NH-4",
+    "nh_numbers": [
+      "NH-4"
+    ],
+    "total_length_km": 64.0,
+    "chainage_start_km": 340.0,
+    "chainage_end_km": 404.0,
+    "appointed_date_contractor": "30-Jun-2001",
+    "end_date_contract": "03-Mar-2008",
+    "concessionaire_or_contractor": "Afkon Infrastructure Ltd.",
+    "dpr_name": null,
+    "entity_role": "concessionaire",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "PCC20-33-2020-06-26",
+    "sr_no_source": 33,
+    "source_document": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_filename": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Completed & PCC / PCOD Issued",
+    "project_name_raw": "Harihar - Haveri from Km. 284 to Km. 340",
+    "corridor_name": "Harihar - Haveri from Km. 284 to Km. 340",
+    "nh_number": "NH-48",
+    "nh_numbers": [
+      "NH-48"
+    ],
+    "total_length_km": 56.0,
+    "chainage_start_km": 284.0,
+    "chainage_end_km": 340.0,
+    "appointed_date_contractor": null,
+    "end_date_contract": "30-Dec-2013",
+    "concessionaire_or_contractor": "Gammon India Ltd",
+    "dpr_name": null,
+    "entity_role": "concessionaire",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "PCC20-34-2020-06-26",
+    "sr_no_source": 34,
+    "source_document": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_filename": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Completed & PCC / PCOD Issued",
+    "project_name_raw": "Chitradurga - Harihar from Km. 207 to Km. 284",
+    "corridor_name": "Chitradurga - Harihar from Km. 207 to Km. 284",
+    "nh_number": "NH-48",
+    "nh_numbers": [
+      "NH-48"
+    ],
+    "total_length_km": 77.0,
+    "chainage_start_km": 207.0,
+    "chainage_end_km": 284.0,
+    "appointed_date_contractor": null,
+    "end_date_contract": "30-Dec-2013",
+    "concessionaire_or_contractor": "Gammon India Ltd",
+    "dpr_name": null,
+    "entity_role": "concessionaire",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "PCC20-35-2020-06-26",
+    "sr_no_source": 35,
+    "source_document": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_filename": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Completed & PCC / PCOD Issued",
+    "project_name_raw": "Tumkur-Chitradurga",
+    "corridor_name": "Tumkur-Chitradurga",
+    "nh_number": "NH-48",
+    "nh_numbers": [
+      "NH-48"
+    ],
+    "total_length_km": 114.0,
+    "chainage_start_km": null,
+    "chainage_end_km": null,
+    "appointed_date_contractor": "01-Mar-2011",
+    "end_date_contract": null,
+    "concessionaire_or_contractor": "IRB Tumkur Chitradurga Tollwasy Pvt. LTd",
+    "dpr_name": null,
+    "entity_role": "concessionaire",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "PCC20-36-2020-06-26",
+    "sr_no_source": 36,
+    "source_document": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_filename": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Completed & PCC / PCOD Issued",
+    "project_name_raw": "Tumkur - Nelamangala(4L)",
+    "corridor_name": "Tumkur - Nelamangala(4L)",
+    "nh_number": "NH-48",
+    "nh_numbers": [
+      "NH-48"
+    ],
+    "total_length_km": 33.0,
+    "chainage_start_km": null,
+    "chainage_end_km": null,
+    "appointed_date_contractor": null,
+    "end_date_contract": "01-Nov-2004",
+    "concessionaire_or_contractor": "Abhijeet Infrastructure Limited",
+    "dpr_name": null,
+    "entity_role": "concessionaire",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "PCC20-37-2020-06-26",
+    "sr_no_source": 37,
+    "source_document": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_filename": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Completed & PCC / PCOD Issued",
+    "project_name_raw": "Access Controlled Highway from Bangalore to Neelamangala",
+    "corridor_name": "Access Controlled Highway from Bangalore to Neelamangala",
+    "nh_number": "NH-48",
+    "nh_numbers": [
+      "NH-48"
+    ],
+    "total_length_km": 20.0,
+    "chainage_start_km": null,
+    "chainage_end_km": null,
+    "appointed_date_contractor": "15-Nov-2007",
+    "end_date_contract": null,
+    "concessionaire_or_contractor": "Navayuga Bengalooru Tollway Pvt Ltd",
+    "dpr_name": null,
+    "entity_role": "concessionaire",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "PCC20-39-2020-06-26",
+    "sr_no_source": 39,
+    "source_document": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_filename": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Completed & PCC / PCOD Issued",
+    "project_name_raw": "O&M and fee Collection from Silk Board Junction (Bangalore) to TN Border (Hosur)",
+    "corridor_name": "O&M and fee Collection from Silk Board Junction (Bangalore) to TN Border (Hosur)",
+    "nh_number": "NH-44",
+    "nh_numbers": [
+      "NH-44"
+    ],
+    "total_length_km": 24.0,
+    "chainage_start_km": null,
+    "chainage_end_km": null,
+    "appointed_date_contractor": null,
+    "end_date_contract": "01-Apr-2011",
+    "concessionaire_or_contractor": "SOMA - NCC - MAYTAS Consortium",
+    "dpr_name": null,
+    "entity_role": "concessionaire",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "PCC20-142-2020-06-26",
+    "sr_no_source": 142,
+    "source_document": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_filename": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Completed & PCC / PCOD Issued",
+    "project_name_raw": "AP/ Karnataka Border - Devanhalli",
+    "corridor_name": "AP/ Karnataka Border - Devanhalli",
+    "nh_number": "NH-44",
+    "nh_numbers": [
+      "NH-44"
+    ],
+    "total_length_km": 71.0,
+    "chainage_start_km": null,
+    "chainage_end_km": null,
+    "appointed_date_contractor": "25-Mar-2007",
+    "end_date_contract": "31-Mar-2017",
+    "concessionaire_or_contractor": "B S Reddy",
+    "dpr_name": null,
+    "entity_role": "concessionaire",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "PCC20-143-2020-06-26",
+    "sr_no_source": 143,
+    "source_document": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_filename": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Completed & PCC / PCOD Issued",
+    "project_name_raw": "Devanhalli - Bengaluru (Pkg No NS-2/BOT/KNT- 2) from km 534.720 to km 556.84 of NH-7",
+    "corridor_name": "Devanhalli - Bengaluru (Pkg No NS-2/BOT/KNT- 2) from km 534.720 to km 556.84 of NH-7",
+    "nh_number": "NH-44",
+    "nh_numbers": [
+      "NH-44"
+    ],
+    "total_length_km": 22.0,
+    "chainage_start_km": 534.72,
+    "chainage_end_km": 556.84,
+    "appointed_date_contractor": "30-Nov-2010",
+    "end_date_contract": null,
+    "concessionaire_or_contractor": "JV of Patel and KNR Construction Ltd.",
+    "dpr_name": null,
+    "entity_role": "concessionaire",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "PCC20-261-2020-06-26",
+    "sr_no_source": 261,
+    "source_document": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_filename": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Completed & PCC / PCOD Issued",
+    "project_name_raw": "Goa / Karnataka (Km.93.700) to Kundapur (Km.283.30)",
+    "corridor_name": "Goa / Karnataka (Km.93.700) to Kundapur (Km.283.30)",
+    "nh_number": "NH-66",
+    "nh_numbers": [
+      "NH-66"
+    ],
+    "total_length_km": 190.0,
+    "chainage_start_km": 93.7,
+    "chainage_end_km": 283.3,
+    "appointed_date_contractor": null,
+    "end_date_contract": null,
+    "concessionaire_or_contractor": "IRB Infrastructure Developers Ltd.",
+    "dpr_name": null,
+    "entity_role": "concessionaire",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "PCC20-262-2020-06-26",
+    "sr_no_source": 262,
+    "source_document": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_filename": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Completed & PCC / PCOD Issued",
+    "project_name_raw": "Kundapur (Km.283.300) to Surathkal (Km358.686) and Nantoor (Km.1.900) to Talapady (Km.17.200)",
+    "corridor_name": "Kundapur (Km.283.300) to Surathkal (Km358.686) and Nantoor (Km.1.900) to Talapady (Km.17.200)",
+    "nh_number": "NH-66",
+    "nh_numbers": [
+      "NH-66"
+    ],
+    "total_length_km": 90.0,
+    "chainage_start_km": 283.3,
+    "chainage_end_km": 358.686,
+    "appointed_date_contractor": "05-Jun-2010",
+    "end_date_contract": null,
+    "concessionaire_or_contractor": "Navayuga Road Projects Pvt Ltd.",
+    "dpr_name": null,
+    "entity_role": "concessionaire",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "PCC20-288-2020-06-26",
+    "sr_no_source": 288,
+    "source_document": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_filename": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Completed & PCC / PCOD Issued",
+    "project_name_raw": "MH/KNT Border to Sangareddy Section from km. 433.00 to km. 515.00 of NH-65",
+    "corridor_name": "MH/KNT Border to Sangareddy Section from km. 433.00 to km. 515.00 of NH-65",
+    "nh_number": "NH-65",
+    "nh_numbers": [
+      "NH-65"
+    ],
+    "total_length_km": 145.0,
+    "chainage_start_km": 433.0,
+    "chainage_end_km": 515.0,
+    "appointed_date_contractor": "01-Apr-2014",
+    "end_date_contract": "17-Sep-2019",
+    "concessionaire_or_contractor": "Larsen & Toubro Ltd.",
+    "dpr_name": null,
+    "entity_role": "concessionaire",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "PCC20-327-2020-06-26",
+    "sr_no_source": 327,
+    "source_document": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_filename": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Completed & PCC / PCOD Issued",
+    "project_name_raw": "Bengaluru-Hoskote- Mulbagal",
+    "corridor_name": "Bengaluru-Hoskote- Mulbagal",
+    "nh_number": "NH-75",
+    "nh_numbers": [
+      "NH-75"
+    ],
+    "total_length_km": 80.0,
+    "chainage_start_km": null,
+    "chainage_end_km": null,
+    "appointed_date_contractor": "05-Jan-2008",
+    "end_date_contract": null,
+    "concessionaire_or_contractor": "Lanco Hoskote Highway Limited",
+    "dpr_name": null,
+    "entity_role": "concessionaire",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "PCC20-328-2020-06-26",
+    "sr_no_source": 328,
+    "source_document": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_filename": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Completed & PCC / PCOD Issued",
+    "project_name_raw": "AP/KNT border-Mulbagal",
+    "corridor_name": "AP/KNT border-Mulbagal",
+    "nh_number": "NH-69",
+    "nh_numbers": [
+      "NH-69",
+      "NH-75"
+    ],
+    "total_length_km": 22.0,
+    "chainage_start_km": null,
+    "chainage_end_km": null,
+    "appointed_date_contractor": "22-May-2013",
+    "end_date_contract": null,
+    "concessionaire_or_contractor": "J.B.Reddy",
+    "dpr_name": null,
+    "entity_role": "concessionaire",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "PCC20-330-2020-06-26",
+    "sr_no_source": 330,
+    "source_document": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_filename": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Completed & PCC / PCOD Issued",
+    "project_name_raw": "Neelamangala - Devihalli from km. 28.20 to km. 110.00",
+    "corridor_name": "Neelamangala - Devihalli from km. 28.20 to km. 110.00",
+    "nh_number": "NH-75",
+    "nh_numbers": [
+      "NH-75"
+    ],
+    "total_length_km": 80.0,
+    "chainage_start_km": 28.2,
+    "chainage_end_km": 110.0,
+    "appointed_date_contractor": null,
+    "end_date_contract": null,
+    "concessionaire_or_contractor": "Lanco Devihalli Highways Limited",
+    "dpr_name": null,
+    "entity_role": "concessionaire",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "PCC20-331-2020-06-26",
+    "sr_no_source": 331,
+    "source_document": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_filename": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Completed & PCC / PCOD Issued",
+    "project_name_raw": "Devihalli - Hassan",
+    "corridor_name": "Devihalli - Hassan",
+    "nh_number": "NH-75",
+    "nh_numbers": [
+      "NH-75"
+    ],
+    "total_length_km": 77.0,
+    "chainage_start_km": null,
+    "chainage_end_km": null,
+    "appointed_date_contractor": null,
+    "end_date_contract": null,
+    "concessionaire_or_contractor": "Larsen & Toubro Ltd.",
+    "dpr_name": null,
+    "entity_role": "concessionaire",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "PCC20-332-2020-06-26",
+    "sr_no_source": 332,
+    "source_document": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_filename": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Completed & PCC / PCOD Issued",
+    "project_name_raw": "B.C. Road - Padil (Suratkal-Nantur)(New Mangalore Port)",
+    "corridor_name": "B.C. Road - Padil (Suratkal-Nantur)(New Mangalore Port)",
+    "nh_number": "NH-66",
+    "nh_numbers": [
+      "NH-66"
+    ],
+    "total_length_km": 37.0,
+    "chainage_start_km": null,
+    "chainage_end_km": null,
+    "appointed_date_contractor": null,
+    "end_date_contract": "04-Dec-2013",
+    "concessionaire_or_contractor": "IRCON International Ltd",
+    "dpr_name": null,
+    "entity_role": "concessionaire",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "PCC20-389-2020-06-26",
+    "sr_no_source": 389,
+    "source_document": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_filename": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Completed & PCC / PCOD Issued",
+    "project_name_raw": "4 laning of Bijapur- Hungund Section of NH- 13 from km 102.00 to km 202.00",
+    "corridor_name": "4 laning of Bijapur- Hungund Section of NH- 13 from km 102.00 to km 202.00",
+    "nh_number": "NH-50",
+    "nh_numbers": [
+      "NH-50"
+    ],
+    "total_length_km": 97.0,
+    "chainage_start_km": 102.0,
+    "chainage_end_km": 202.0,
+    "appointed_date_contractor": "08-Feb-2010",
+    "end_date_contract": "21-Jun-2012",
+    "concessionaire_or_contractor": "Sadbhav Engineering Limited & Montecarlo Construction Ltd.",
+    "dpr_name": null,
+    "entity_role": "concessionaire",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "PCC20-390-2020-06-26",
+    "sr_no_source": 390,
+    "source_document": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_filename": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Completed & PCC / PCOD Issued",
+    "project_name_raw": "4/6 Laning of Hungund - Hospet from km. 323.00 to km. 420.00 of Old NH- 13 (NH-50)",
+    "corridor_name": "4/6 Laning of Hungund - Hospet from km. 323.00 to km. 420.00 of Old NH- 13 (NH-50)",
+    "nh_number": "NH-50",
+    "nh_numbers": [
+      "NH-50"
+    ],
+    "total_length_km": 97.0,
+    "chainage_start_km": 323.0,
+    "chainage_end_km": 420.0,
+    "appointed_date_contractor": "08-Sep-2010",
+    "end_date_contract": "14-May-2014",
+    "concessionaire_or_contractor": "GMR - Oriental Structural Engineers Pvt. Ltd.",
+    "dpr_name": null,
+    "entity_role": "concessionaire",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "PCC20-391-2020-06-26",
+    "sr_no_source": 391,
+    "source_document": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_filename": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Completed & PCC / PCOD Issued",
+    "project_name_raw": "Hospet - Chitradurga from km. 299.00 to km. 418.750",
+    "corridor_name": "Hospet - Chitradurga from km. 299.00 to km. 418.750",
+    "nh_number": "NH-50",
+    "nh_numbers": [
+      "NH-50"
+    ],
+    "total_length_km": 120.0,
+    "chainage_start_km": 299.0,
+    "chainage_end_km": 418.75,
+    "appointed_date_contractor": "18-Feb-2016",
+    "end_date_contract": null,
+    "concessionaire_or_contractor": "TRIL Roads Pvt. Ltd.",
+    "dpr_name": null,
+    "entity_role": "concessionaire",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "PCC20-448-2020-06-26",
+    "sr_no_source": 448,
+    "source_document": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_filename": "01CompletedPCCPCODIssuedmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Completed & PCC / PCOD Issued",
+    "project_name_raw": "Bijapur (Km.195.000) - Gulbarga - Homnabad (Km. 418.00) of NH-218 (New NH-50)",
+    "corridor_name": "Bijapur (Km.195.000) - Gulbarga - Homnabad (Km. 418.00) of NH-218 (New NH-50)",
+    "nh_number": "NH-50",
+    "nh_numbers": [
+      "NH-50"
+    ],
+    "total_length_km": 220.0,
+    "chainage_start_km": 195.0,
+    "chainage_end_km": 418.0,
+    "appointed_date_contractor": "30-Mar-2015",
+    "end_date_contract": "20-Sep-2019",
+    "concessionaire_or_contractor": "Larsen & Toubro Ltd.",
+    "dpr_name": null,
+    "entity_role": "concessionaire",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "IMPL20-34-2020-06-26",
+    "sr_no_source": 34,
+    "source_document": "02UImay.pdf",
+    "source_pdf_filename": "02UImay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Under Implementation",
+    "project_name_raw": "Six laning of Haveri (Km 340) to Hubli (Km 403.400) section of NH4 in Karnataka",
+    "corridor_name": "Six laning of Haveri (Km 340) to Hubli (Km 403.400) section of NH4 in Karnataka",
+    "nh_number": "NH-48",
+    "nh_numbers": [
+      "NH-48"
+    ],
+    "total_length_km": 63.0,
+    "chainage_start_km": 340.0,
+    "chainage_end_km": 403.4,
+    "appointed_date_contractor": "21/03/2017",
+    "end_date_contract": "",
+    "concessionaire_or_contractor": "Montecarlo Ltd.",
+    "dpr_name": null,
+    "entity_role": "contractor",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "IMPL20-35-2020-06-26",
+    "sr_no_source": 35,
+    "source_document": "02UImay.pdf",
+    "source_pdf_filename": "02UImay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Under Implementation",
+    "project_name_raw": "Davanagere - Haveri of NH- 48 (Old NH-4) from km. 260.00 to km. 338.923",
+    "corridor_name": "Davanagere - Haveri of NH- 48 (Old NH-4) from km. 260.00 to km. 338.923",
+    "nh_number": "NH-48",
+    "nh_numbers": [
+      "NH-48"
+    ],
+    "total_length_km": 79.0,
+    "chainage_start_km": 260.0,
+    "chainage_end_km": 338.923,
+    "appointed_date_contractor": "29/03/2017",
+    "end_date_contract": "",
+    "concessionaire_or_contractor": "IRCON International Limited",
+    "dpr_name": null,
+    "entity_role": "contractor",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "IMPL20-36-2020-06-26",
+    "sr_no_source": 36,
+    "source_document": "02UImay.pdf",
+    "source_pdf_filename": "02UImay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Under Implementation",
+    "project_name_raw": "Chitradurga - Davanagere including Chitradurga bypass of NH-48 (Old NH- 4)",
+    "corridor_name": "Chitradurga - Davanagere including Chitradurga bypass of NH-48 (Old NH- 4)",
+    "nh_number": "NH-48",
+    "nh_numbers": [
+      "NH-48"
+    ],
+    "total_length_km": 73.0,
+    "chainage_start_km": null,
+    "chainage_end_km": null,
+    "appointed_date_contractor": "31/03/2017",
+    "end_date_contract": "",
+    "concessionaire_or_contractor": "PNC Infratech Limited",
+    "dpr_name": null,
+    "entity_role": "contractor",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "IMPL20-176-2020-06-26",
+    "sr_no_source": 176,
+    "source_document": "02UImay.pdf",
+    "source_pdf_filename": "02UImay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Under Implementation",
+    "project_name_raw": "Bellary to Byrapura Section km 253.600 to km 308.550 of NH-150A",
+    "corridor_name": "Bellary to Byrapura Section km 253.600 to km 308.550 of NH-150A",
+    "nh_number": "NH-150A",
+    "nh_numbers": [
+      "NH-150A"
+    ],
+    "total_length_km": 55.0,
+    "chainage_start_km": 253.6,
+    "chainage_end_km": 308.55,
+    "appointed_date_contractor": "01/06/2018",
+    "end_date_contract": "",
+    "concessionaire_or_contractor": "Dilip Buildcon Ltd.",
+    "dpr_name": null,
+    "entity_role": "contractor",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "IMPL20-177-2020-06-26",
+    "sr_no_source": 177,
+    "source_document": "02UImay.pdf",
+    "source_pdf_filename": "02UImay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Under Implementation",
+    "project_name_raw": "Byrapura to Challakere Section from km 308.550 to km 358.500 of NH-150 A",
+    "corridor_name": "Byrapura to Challakere Section from km 308.550 to km 358.500 of NH-150 A",
+    "nh_number": "NH-150A",
+    "nh_numbers": [
+      "NH-150A"
+    ],
+    "total_length_km": 50.0,
+    "chainage_start_km": 308.55,
+    "chainage_end_km": 358.5,
+    "appointed_date_contractor": "26/03/2018",
+    "end_date_contract": "",
+    "concessionaire_or_contractor": "Dilip Buildcon Ltd.",
+    "dpr_name": null,
+    "entity_role": "contractor",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "IMPL20-181-2020-06-26",
+    "sr_no_source": 181,
+    "source_document": "02UImay.pdf",
+    "source_pdf_filename": "02UImay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Under Implementation",
+    "project_name_raw": "Hassan (km 184.912) to Maranahally (km 230.060) of NH - 75 in Karnataka",
+    "corridor_name": "Hassan (km 184.912) to Maranahally (km 230.060) of NH - 75 in Karnataka",
+    "nh_number": "NH-48",
+    "nh_numbers": [
+      "NH-48"
+    ],
+    "total_length_km": 45.0,
+    "chainage_start_km": 184.912,
+    "chainage_end_km": 230.06,
+    "appointed_date_contractor": "31/03/2016",
+    "end_date_contract": "",
+    "concessionaire_or_contractor": "Isolux Corsan Pvt. Ltd",
+    "dpr_name": null,
+    "entity_role": "contractor",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "IMPL20-182-2020-06-26",
+    "sr_no_source": 182,
+    "source_document": "02UImay.pdf",
+    "source_pdf_filename": "02UImay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Under Implementation",
+    "project_name_raw": "Addahole (km 255.703) to B C Road (km. 318.755) [Addahole to Baniwal Pkg II]",
+    "corridor_name": "Addahole (km 255.703) to B C Road (km. 318.755) [Addahole to Baniwal Pkg II]",
+    "nh_number": "NH-75",
+    "nh_numbers": [
+      "NH-75"
+    ],
+    "total_length_km": 63.0,
+    "chainage_start_km": 255.703,
+    "chainage_end_km": 318.755,
+    "appointed_date_contractor": "31/03/2016",
+    "end_date_contract": "",
+    "concessionaire_or_contractor": "Larsen & Toubro Ltd.",
+    "dpr_name": null,
+    "entity_role": "contractor",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "IMPL20-186-2020-06-26",
+    "sr_no_source": 186,
+    "source_document": "02UImay.pdf",
+    "source_pdf_filename": "02UImay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Under Implementation",
+    "project_name_raw": "Bangalore-Nidagatta (Pkg. I)",
+    "corridor_name": "Bangalore-Nidagatta (Pkg. I)",
+    "nh_number": "NH-275",
+    "nh_numbers": [
+      "NH-275"
+    ],
+    "total_length_km": 56.0,
+    "chainage_start_km": null,
+    "chainage_end_km": null,
+    "appointed_date_contractor": "28/02/2018",
+    "end_date_contract": "",
+    "concessionaire_or_contractor": "Dilip Buildcon Ltd.",
+    "dpr_name": null,
+    "entity_role": "contractor",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "IMPL20-187-2020-06-26",
+    "sr_no_source": 187,
+    "source_document": "02UImay.pdf",
+    "source_pdf_filename": "02UImay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Under Implementation",
+    "project_name_raw": "Nidagatta-Mysore (Pkg II)",
+    "corridor_name": "Nidagatta-Mysore (Pkg II)",
+    "nh_number": "NH-275",
+    "nh_numbers": [
+      "NH-275"
+    ],
+    "total_length_km": 61.0,
+    "chainage_start_km": null,
+    "chainage_end_km": null,
+    "appointed_date_contractor": "28/02/2018",
+    "end_date_contract": "",
+    "concessionaire_or_contractor": "Dilip Buildcon Ltd.",
+    "dpr_name": null,
+    "entity_role": "contractor",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "IMPL20-188-2020-06-26",
+    "sr_no_source": 188,
+    "source_document": "02UImay.pdf",
+    "source_pdf_filename": "02UImay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Under Implementation",
+    "project_name_raw": "Hospet-Bellary- Karnataka/AP Border from Km.280.080 to Km.375.450",
+    "corridor_name": "Hospet-Bellary- Karnataka/AP Border from Km.280.080 to Km.375.450",
+    "nh_number": "NH-67",
+    "nh_numbers": [
+      "NH-67"
+    ],
+    "total_length_km": 95.0,
+    "chainage_start_km": 280.08,
+    "chainage_end_km": 375.45,
+    "appointed_date_contractor": "11/08/2016",
+    "end_date_contract": "",
+    "concessionaire_or_contractor": "Gammon Engineers & Contractors Pvt. Ltd.",
+    "dpr_name": null,
+    "entity_role": "contractor",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "IMPL20-189-2020-06-26",
+    "sr_no_source": 189,
+    "source_document": "02UImay.pdf",
+    "source_pdf_filename": "02UImay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Under Implementation",
+    "project_name_raw": "Hubli - Hospet Section of NH-63 from: Km128.850 to Km 272.571.",
+    "corridor_name": "Hubli - Hospet Section of NH-63 from: Km128.850 to Km 272.571.",
+    "nh_number": "NH-67",
+    "nh_numbers": [
+      "NH-67"
+    ],
+    "total_length_km": 144.0,
+    "chainage_start_km": 128.85,
+    "chainage_end_km": 272.571,
+    "appointed_date_contractor": "08/08/2016",
+    "end_date_contract": "",
+    "concessionaire_or_contractor": "BSC - KNR (JV)",
+    "dpr_name": null,
+    "entity_role": "contractor",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "IMPL20-250-2020-06-26",
+    "sr_no_source": 250,
+    "source_document": "02UImay.pdf",
+    "source_pdf_filename": "02UImay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Under Implementation",
+    "project_name_raw": "BRT Tiger Reserve Boundary (Km.287.500) to Bangalore Section (Km.458.420) of NH-209 in Karnataka",
+    "corridor_name": "BRT Tiger Reserve Boundary (Km.287.500) to Bangalore Section (Km.458.420) of NH-209 in Karnataka",
+    "nh_number": "NH-948",
+    "nh_numbers": [
+      "NH-948"
+    ],
+    "total_length_km": 171.0,
+    "chainage_start_km": 287.5,
+    "chainage_end_km": 458.42,
+    "appointed_date_contractor": "26/09/2016",
+    "end_date_contract": "",
+    "concessionaire_or_contractor": "Sadbhav Infrastructure Projects Ltd.",
+    "dpr_name": null,
+    "entity_role": "contractor",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "IMPL20-275-2020-06-26",
+    "sr_no_source": 275,
+    "source_document": "02UImay.pdf",
+    "source_pdf_filename": "02UImay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Under Implementation",
+    "project_name_raw": "Tumkur-Shimoga (Pkg-I) from Mallasandra to Karadi village of NH-206",
+    "corridor_name": "Tumkur-Shimoga (Pkg-I) from Mallasandra to Karadi village of NH-206",
+    "nh_number": "NH-73",
+    "nh_numbers": [
+      "NH-73"
+    ],
+    "total_length_km": 53.0,
+    "chainage_start_km": null,
+    "chainage_end_km": null,
+    "appointed_date_contractor": "07/03/2018",
+    "end_date_contract": "",
+    "concessionaire_or_contractor": "Ashoka Buildcon Limited",
+    "dpr_name": null,
+    "entity_role": "contractor",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "IMPL20-276-2020-06-26",
+    "sr_no_source": 276,
+    "source_document": "02UImay.pdf",
+    "source_pdf_filename": "02UImay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Under Implementation",
+    "project_name_raw": "Tumkur-Shimoga (Pkg-II) from Km 65.195 (Karadi) to Km 121.900 (Banawara) of NH-206",
+    "corridor_name": "Tumkur-Shimoga (Pkg-II) from Km 65.195 (Karadi) to Km 121.900 (Banawara) of NH-206",
+    "nh_number": "NH-73",
+    "nh_numbers": [
+      "NH-73"
+    ],
+    "total_length_km": 57.0,
+    "chainage_start_km": null,
+    "chainage_end_km": null,
+    "appointed_date_contractor": "07/03/2018",
+    "end_date_contract": "",
+    "concessionaire_or_contractor": "Ashoka Buildcon Limited",
+    "dpr_name": null,
+    "entity_role": "contractor",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "IMPL20-325-2020-06-26",
+    "sr_no_source": 325,
+    "source_document": "02UImay.pdf",
+    "source_pdf_filename": "02UImay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Under Implementation",
+    "project_name_raw": "Belgaum-Khanapur Pkg I (Km 0.000-Km 30.800) of NH-4A",
+    "corridor_name": "Belgaum-Khanapur Pkg I (Km 0.000-Km 30.800) of NH-4A",
+    "nh_number": "NH-748",
+    "nh_numbers": [
+      "NH-748"
+    ],
+    "total_length_km": 30.0,
+    "chainage_start_km": 0.0,
+    "chainage_end_km": 30.8,
+    "appointed_date_contractor": "07/03/2018",
+    "end_date_contract": "",
+    "concessionaire_or_contractor": "Ashoka Buildcon Limited",
+    "dpr_name": null,
+    "entity_role": "contractor",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "IMPL20-326-2020-06-26",
+    "sr_no_source": 326,
+    "source_document": "02UImay.pdf",
+    "source_pdf_filename": "02UImay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Under Implementation",
+    "project_name_raw": "Khanapur-Karnataka / Goa Border (Pkg II) [km. 30.0 - km. 84.12]",
+    "corridor_name": "Khanapur-Karnataka / Goa Border (Pkg II) [km. 30.0 - km. 84.12]",
+    "nh_number": "NH-4A",
+    "nh_numbers": [
+      "NH-4A"
+    ],
+    "total_length_km": 54.0,
+    "chainage_start_km": 30.0,
+    "chainage_end_km": 84.12,
+    "appointed_date_contractor": "27/02/2018",
+    "end_date_contract": "",
+    "concessionaire_or_contractor": "Mr. Dilip Suryavanshi MD & Mr. Devendra Jain,CEO",
+    "dpr_name": null,
+    "entity_role": "contractor",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "AWD20-54-2020-06-26",
+    "sr_no_source": 54,
+    "source_document": "03AwardedButNotStart.pdf",
+    "source_pdf_filename": "03AwardedButNotStart.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Awarded But Not Started",
+    "project_name_raw": "Challakere to Hariyur section from km 358.500 to km 414.205 of NH- 150 A",
+    "corridor_name": "Challakere to Hariyur section from km 358.500 to km 414.205 of NH- 150 A",
+    "nh_number": "NH-150A",
+    "nh_numbers": [
+      "NH-150A"
+    ],
+    "total_length_km": 56.0,
+    "chainage_start_km": 358.5,
+    "chainage_end_km": 414.205,
+    "loa_date_civil_work": "01/06/2018",
+    "concessionaire_or_contractor": "PNC Infratech Limited",
+    "dpr_name": null,
+    "entity_role": "concessionaire",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "AWD20-64-2020-06-26",
+    "sr_no_source": 64,
+    "source_document": "03AwardedButNotStart.pdf",
+    "source_pdf_filename": "03AwardedButNotStart.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Awarded But Not Started",
+    "project_name_raw": "Belakeri Port to Kumta - Sirsi road from km 0.00 - km 4.265 of Belekeri Port Road Link Rd. and km 4.965 - km 60.00 of SH-69",
+    "corridor_name": "Belakeri Port to Kumta - Sirsi road from km 0.00 - km 4.265 of Belekeri Port Road Link Rd. and km 4.965 - km 60.00 of SH-69",
+    "nh_number": "NH-766E",
+    "nh_numbers": [
+      "NH-766E",
+      "NH-766EE"
+    ],
+    "total_length_km": 59.0,
+    "chainage_start_km": 0.0,
+    "chainage_end_km": 4.265,
+    "loa_date_civil_work": "27/03/2018",
+    "concessionaire_or_contractor": "R.N.S. Infrastructure Ltd. Gayatri Projects Ltd (JV)",
+    "dpr_name": null,
+    "entity_role": "concessionaire",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "AWD20-71-2020-06-26",
+    "sr_no_source": 71,
+    "source_document": "03AwardedButNotStart.pdf",
+    "source_pdf_filename": "03AwardedButNotStart.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Awarded But Not Started",
+    "project_name_raw": "Tumkur-Shimoga (Pkg-III) from Km 121.900 (Banawara) to Km 170.415 (Bettadahalli) of Old NH- 206",
+    "corridor_name": "Tumkur-Shimoga (Pkg-III) from Km 121.900 (Banawara) to Km 170.415 (Bettadahalli) of Old NH- 206",
+    "nh_number": "NH-206",
+    "nh_numbers": [
+      "NH-206"
+    ],
+    "total_length_km": 49.0,
+    "chainage_start_km": 121.9,
+    "chainage_end_km": 170.415,
+    "loa_date_civil_work": "14/02/2020",
+    "concessionaire_or_contractor": "Ashoka Buildcon Limited",
+    "dpr_name": null,
+    "entity_role": "concessionaire",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "AWD20-72-2020-06-26",
+    "sr_no_source": 72,
+    "source_document": "03AwardedButNotStart.pdf",
+    "source_pdf_filename": "03AwardedButNotStart.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Awarded But Not Started",
+    "project_name_raw": "4L of Bettadahalli- Shivamogga section from Km.170.415 to km. 226.750 of NH-206 (Tumkur- Shivamogga Pkg-IV)",
+    "corridor_name": "4L of Bettadahalli- Shivamogga section from Km.170.415 to km. 226.750 of NH-206 (Tumkur- Shivamogga Pkg-IV)",
+    "nh_number": "NH-206",
+    "nh_numbers": [
+      "NH-206"
+    ],
+    "total_length_km": 56.0,
+    "chainage_start_km": 170.415,
+    "chainage_end_km": 226.75,
+    "loa_date_civil_work": "08/03/2019",
+    "concessionaire_or_contractor": "Ashoka Buildcon Limited",
+    "dpr_name": null,
+    "entity_role": "concessionaire",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "BAL20-24-2020-06-26",
+    "sr_no_source": 24,
+    "source_document": "04BFAmay.pdf",
+    "source_pdf_filename": "04BFAmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Balance For Award",
+    "project_name_raw": "Bangalore-Chennai Expressway-Package-I of Phase-I from km 0.00 to km 26.400 from Bangalore- Malur",
+    "corridor_name": "Bangalore-Chennai Expressway-Package-I of Phase-I from km 0.00 to km 26.400 from Bangalore- Malur",
+    "nh_number": "NE-5",
+    "nh_numbers": [
+      "NE-5"
+    ],
+    "total_length_km": 26.0,
+    "chainage_start_km": 0.0,
+    "chainage_end_km": 26.4,
+    "lanes_raw": "8L",
+    "mode_raw": "HAM",
+    "concessionaire_or_contractor": null,
+    "dpr_name": "Egis India Consulting Engineers Pvt. Ltd.",
+    "entity_role": "dpr_consultant",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "BAL20-25-2020-06-26",
+    "sr_no_source": 25,
+    "source_document": "04BFAmay.pdf",
+    "source_pdf_filename": "04BFAmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Balance For Award",
+    "project_name_raw": "Bangalore-Chennai Expressway-Package-II of Phase-I from km 26.400 to km 53.500 from Malur - Bangarpet",
+    "corridor_name": "Bangalore-Chennai Expressway-Package-II of Phase-I from km 26.400 to km 53.500 from Malur - Bangarpet",
+    "nh_number": "NE-5",
+    "nh_numbers": [
+      "NE-5"
+    ],
+    "total_length_km": 27.0,
+    "chainage_start_km": 26.4,
+    "chainage_end_km": 53.5,
+    "lanes_raw": "8L",
+    "mode_raw": "HAM",
+    "concessionaire_or_contractor": null,
+    "dpr_name": "Egis India Consulting Engineers Pvt. Ltd.",
+    "entity_role": "dpr_consultant",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "BAL20-26-2020-06-26",
+    "sr_no_source": 26,
+    "source_document": "04BFAmay.pdf",
+    "source_pdf_filename": "04BFAmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Balance For Award",
+    "project_name_raw": "Bangalore-Chennai Expressway-Package-III of Phase-I from km 53.500 to km 71.00 from Bangarpet- Bethamangala",
+    "corridor_name": "Bangalore-Chennai Expressway-Package-III of Phase-I from km 53.500 to km 71.00 from Bangarpet- Bethamangala",
+    "nh_number": "NE-5",
+    "nh_numbers": [
+      "NE-5"
+    ],
+    "total_length_km": 18.0,
+    "chainage_start_km": 53.5,
+    "chainage_end_km": 71.0,
+    "lanes_raw": "8L",
+    "mode_raw": "HAM",
+    "concessionaire_or_contractor": null,
+    "dpr_name": "Egis India Consulting Engineers Pvt. Ltd.",
+    "entity_role": "dpr_consultant",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "BAL20-27-2020-06-26",
+    "sr_no_source": 27,
+    "source_document": "04BFAmay.pdf",
+    "source_pdf_filename": "04BFAmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Balance For Award",
+    "project_name_raw": "Bangalore Chennai Expressway (Phase-II Pkg-I) from km.71.000 to Km 96.000 (Bethamangala in the state of Karnataka to Byreddypalli)",
+    "corridor_name": "Bangalore Chennai Expressway (Phase-II Pkg-I) from km.71.000 to Km 96.000 (Bethamangala in the state of Karnataka to Byreddypalli)",
+    "nh_number": "NO-NH",
+    "nh_numbers": [
+      "NO-NH"
+    ],
+    "total_length_km": 25.0,
+    "chainage_start_km": 71.0,
+    "chainage_end_km": 96.0,
+    "lanes_raw": "",
+    "mode_raw": "HAM",
+    "concessionaire_or_contractor": null,
+    "dpr_name": "EGIS Bceom International S A in association with SECON Pvt Ltd",
+    "entity_role": "dpr_consultant",
+    "state_raw": "Karnataka, Andhra Pradesh",
+    "states": [
+      "Karnataka",
+      "Andhra Pradesh"
+    ]
+  },
+  {
+    "snapshot_key": "BAL20-68-2020-06-26",
+    "sr_no_source": 68,
+    "source_document": "04BFAmay.pdf",
+    "source_pdf_filename": "04BFAmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Balance For Award",
+    "project_name_raw": "MH/KT Border - Belgaum",
+    "corridor_name": "MH/KT Border - Belgaum",
+    "nh_number": "NH-4",
+    "nh_numbers": [
+      "NH-4"
+    ],
+    "total_length_km": 78.0,
+    "chainage_start_km": null,
+    "chainage_end_km": null,
+    "lanes_raw": "6L",
+    "mode_raw": "TBD",
+    "concessionaire_or_contractor": null,
+    "dpr_name": "STUP Consultant Pvt Ltd.",
+    "entity_role": "dpr_consultant",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "BAL20-69-2020-06-26",
+    "sr_no_source": 69,
+    "source_document": "04BFAmay.pdf",
+    "source_pdf_filename": "04BFAmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Balance For Award",
+    "project_name_raw": "4/6L of Bangalore - Pune Section of bypass connecting Dharwad - Hubli from km. 403.80 to km. 433.20",
+    "corridor_name": "4/6L of Bangalore - Pune Section of bypass connecting Dharwad - Hubli from km. 403.80 to km. 433.20",
+    "nh_number": "NH-4",
+    "nh_numbers": [
+      "NH-4"
+    ],
+    "total_length_km": 30.0,
+    "chainage_start_km": 403.8,
+    "chainage_end_km": 433.2,
+    "lanes_raw": "4L/6L",
+    "mode_raw": "BOT Toll",
+    "concessionaire_or_contractor": null,
+    "dpr_name": "CV Kand Consultants P. Ltd.,",
+    "entity_role": "dpr_consultant",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "BAL20-70-2020-06-26",
+    "sr_no_source": 70,
+    "source_document": "04BFAmay.pdf",
+    "source_pdf_filename": "04BFAmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Balance For Award",
+    "project_name_raw": "Tumkur - Nelamangala (6L)",
+    "corridor_name": "Tumkur - Nelamangala (6L)",
+    "nh_number": "NH-4",
+    "nh_numbers": [
+      "NH-4"
+    ],
+    "total_length_km": 46.0,
+    "chainage_start_km": null,
+    "chainage_end_km": null,
+    "lanes_raw": "6L",
+    "mode_raw": "TBD",
+    "concessionaire_or_contractor": null,
+    "dpr_name": "M/s. Secon Pvt. Ltd.,",
+    "entity_role": "dpr_consultant",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "BAL20-71-2020-06-26",
+    "sr_no_source": 71,
+    "source_document": "04BFAmay.pdf",
+    "source_pdf_filename": "04BFAmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Balance For Award",
+    "project_name_raw": "Bangalore Ring Road (STRR)-NH-948A- Package-II of Phase-I from Magadi to Ramanagara from km 46.300 to 79.00",
+    "corridor_name": "Bangalore Ring Road (STRR)-NH-948A- Package-II of Phase-I from Magadi to Ramanagara from km 46.300 to 79.00",
+    "nh_number": "NH-948A",
+    "nh_numbers": [
+      "NH-948A"
+    ],
+    "total_length_km": 33.0,
+    "chainage_start_km": 46.3,
+    "chainage_end_km": 79.0,
+    "lanes_raw": "6L",
+    "mode_raw": "HAM",
+    "concessionaire_or_contractor": null,
+    "dpr_name": "Louis Berger Group Inc.",
+    "entity_role": "dpr_consultant",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "BAL20-73-2020-06-26",
+    "sr_no_source": 73,
+    "source_document": "04BFAmay.pdf",
+    "source_pdf_filename": "04BFAmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Balance For Award",
+    "project_name_raw": "Bangalore Ring Road (STRR) - NH - 948A - Package-II of Phase-II from to BNP elevated highway in the entire core area of BNP and in adjoining ESZ area @ 1 km each on both sides including approaches from km 112.600 to km 120.700",
+    "corridor_name": "Bangalore Ring Road (STRR) - NH - 948A - Package-II of Phase-II from to BNP elevated highway in the entire core area of BNP and in adjoining ESZ area @ 1 km each on both sides including approaches from km 112.600 to km 120.700",
+    "nh_number": "NH-948A",
+    "nh_numbers": [
+      "NH-948A"
+    ],
+    "total_length_km": 8.0,
+    "chainage_start_km": 112.6,
+    "chainage_end_km": 120.7,
+    "lanes_raw": "6L",
+    "mode_raw": "HAM",
+    "concessionaire_or_contractor": null,
+    "dpr_name": "Louis Berger Group Inc.",
+    "entity_role": "dpr_consultant",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "BAL20-74-2020-06-26",
+    "sr_no_source": 74,
+    "source_document": "04BFAmay.pdf",
+    "source_pdf_filename": "04BFAmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Balance For Award",
+    "project_name_raw": "Bangalore Ring Road (STRR)-NH-948A- Package-III of Phase-II from BNP to Belagondapalli(TN) from km 120.700 to 144.480",
+    "corridor_name": "Bangalore Ring Road (STRR)-NH-948A- Package-III of Phase-II from BNP to Belagondapalli(TN) from km 120.700 to 144.480",
+    "nh_number": "NH-948A",
+    "nh_numbers": [
+      "NH-948A"
+    ],
+    "total_length_km": 24.0,
+    "chainage_start_km": 120.7,
+    "chainage_end_km": 144.48,
+    "lanes_raw": "6L",
+    "mode_raw": "HAM",
+    "concessionaire_or_contractor": null,
+    "dpr_name": "Louis Berger Group Inc.",
+    "entity_role": "dpr_consultant",
+    "state_raw": "Karnataka, Tamil Nadu",
+    "states": [
+      "Karnataka",
+      "Tamil Nadu"
+    ]
+  },
+  {
+    "snapshot_key": "BAL20-75-2020-06-26",
+    "sr_no_source": 75,
+    "source_document": "04BFAmay.pdf",
+    "source_pdf_filename": "04BFAmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Balance For Award",
+    "project_name_raw": "Bangalore Ring Road (STRR) \u2013NH-948A- Package-I of Phase-I from Dobbaspet to Magadi from km 0.00 to 46.300",
+    "corridor_name": "Bangalore Ring Road (STRR) \u2013NH-948A- Package-I of Phase-I from Dobbaspet to Magadi from km 0.00 to 46.300",
+    "nh_number": "NH-948A",
+    "nh_numbers": [
+      "NH-948A"
+    ],
+    "total_length_km": 46.0,
+    "chainage_start_km": 0.0,
+    "chainage_end_km": 46.3,
+    "lanes_raw": "6L",
+    "mode_raw": "HAM",
+    "concessionaire_or_contractor": null,
+    "dpr_name": "Louis Berger Group Inc.",
+    "entity_role": "dpr_consultant",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "BAL20-76-2020-06-26",
+    "sr_no_source": 76,
+    "source_document": "04BFAmay.pdf",
+    "source_pdf_filename": "04BFAmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Balance For Award",
+    "project_name_raw": "Bangalore Ring Road (STRR)-NH-948A- Package-I of Phase-II from Ramanagara to BNP from km 79.00 to 112.600",
+    "corridor_name": "Bangalore Ring Road (STRR)-NH-948A- Package-I of Phase-II from Ramanagara to BNP from km 79.00 to 112.600",
+    "nh_number": "NH-948A",
+    "nh_numbers": [
+      "NH-948A"
+    ],
+    "total_length_km": 34.0,
+    "chainage_start_km": 79.0,
+    "chainage_end_km": 112.6,
+    "lanes_raw": "6L",
+    "mode_raw": "HAM",
+    "concessionaire_or_contractor": null,
+    "dpr_name": "Louis Berger Group Inc.",
+    "entity_role": "dpr_consultant",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "BAL20-77-2020-06-26",
+    "sr_no_source": 77,
+    "source_document": "04BFAmay.pdf",
+    "source_pdf_filename": "04BFAmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Balance For Award",
+    "project_name_raw": "Bangalore Ring Road Pkg 1 [4 Laning from km 0.00 to km 42.00 of Dobbaspet to Doddaballapura Bypass section of NH-648 (old NH-207)]",
+    "corridor_name": "Bangalore Ring Road Pkg 1 [4 Laning from km 0.00 to km 42.00 of Dobbaspet to Doddaballapura Bypass section of NH-648 (old NH-207)]",
+    "nh_number": "NH-648",
+    "nh_numbers": [
+      "NH-648"
+    ],
+    "total_length_km": 42.0,
+    "chainage_start_km": 0.0,
+    "chainage_end_km": 42.0,
+    "lanes_raw": "4L/6L",
+    "mode_raw": "HAM",
+    "concessionaire_or_contractor": null,
+    "dpr_name": "LBG Inc.",
+    "entity_role": "dpr_consultant",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "BAL20-78-2020-06-26",
+    "sr_no_source": 78,
+    "source_document": "04BFAmay.pdf",
+    "source_pdf_filename": "04BFAmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Balance For Award",
+    "project_name_raw": "Bangalore Ring Road Pkg 2 [4 laning from km. 42.000 to km. 80.00 of Doddaballapura Bypass to Hoskote section of NH-648 (Old NH-207)",
+    "corridor_name": "Bangalore Ring Road Pkg 2 [4 laning from km. 42.000 to km. 80.00 of Doddaballapura Bypass to Hoskote section of NH-648 (Old NH-207)",
+    "nh_number": "NH-648",
+    "nh_numbers": [
+      "NH-648"
+    ],
+    "total_length_km": 38.0,
+    "chainage_start_km": 42.0,
+    "chainage_end_km": 80.0,
+    "lanes_raw": "4L/6L",
+    "mode_raw": "HAM",
+    "concessionaire_or_contractor": null,
+    "dpr_name": "LBG Inc.",
+    "entity_role": "dpr_consultant",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "BAL20-111-2020-06-26",
+    "sr_no_source": 111,
+    "source_document": "04BFAmay.pdf",
+    "source_pdf_filename": "04BFAmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Balance For Award",
+    "project_name_raw": "Kumta Bypass",
+    "corridor_name": "Kumta Bypass",
+    "nh_number": "NH-66",
+    "nh_numbers": [
+      "NH-66"
+    ],
+    "total_length_km": 8.0,
+    "chainage_start_km": null,
+    "chainage_end_km": null,
+    "lanes_raw": "Others",
+    "mode_raw": "TBD",
+    "concessionaire_or_contractor": null,
+    "dpr_name": "Indian Technocrats Ltd",
+    "entity_role": "dpr_consultant",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "BAL20-156-2020-06-26",
+    "sr_no_source": 156,
+    "source_document": "04BFAmay.pdf",
+    "source_pdf_filename": "04BFAmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Balance For Award",
+    "project_name_raw": "Flyover at Kalladka Town including approaches from Km. 311.57 to Km. 313.67 in Addahole to B.C. Road section",
+    "corridor_name": "Flyover at Kalladka Town including approaches from Km. 311.57 to Km. 313.67 in Addahole to B.C. Road section",
+    "nh_number": "NH-75",
+    "nh_numbers": [
+      "NH-75"
+    ],
+    "total_length_km": 2.0,
+    "chainage_start_km": 311.57,
+    "chainage_end_km": 313.67,
+    "lanes_raw": "6L",
+    "mode_raw": "EPC",
+    "concessionaire_or_contractor": null,
+    "dpr_name": "M/s Voyants Solutions Pvt. Ltd., Gurugram",
+    "entity_role": "dpr_consultant",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "BAL20-157-2020-06-26",
+    "sr_no_source": 157,
+    "source_document": "04BFAmay.pdf",
+    "source_pdf_filename": "04BFAmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Balance For Award",
+    "project_name_raw": "4L of Addahole (Near Gundya) to Bantwal Cross section (Pkg-01) from Design Km 255.703 to Design Km 270.270 of NH-75 (Old NH-48)",
+    "corridor_name": "4L of Addahole (Near Gundya) to Bantwal Cross section (Pkg-01) from Design Km 255.703 to Design Km 270.270 of NH-75 (Old NH-48)",
+    "nh_number": "NH-75",
+    "nh_numbers": [
+      "NH-75"
+    ],
+    "total_length_km": 15.0,
+    "chainage_start_km": 255.703,
+    "chainage_end_km": 270.27,
+    "lanes_raw": "4L",
+    "mode_raw": "EPC",
+    "concessionaire_or_contractor": null,
+    "dpr_name": "M/s Yongma Engineering Co.Ltd in JV with DONG IL Engineering Consultants Co., Ltd and in association with Cho & Kim Engineering Pvt Ltd.",
+    "entity_role": "dpr_consultant",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "BAL20-158-2020-06-26",
+    "sr_no_source": 158,
+    "source_document": "04BFAmay.pdf",
+    "source_pdf_filename": "04BFAmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Balance For Award",
+    "project_name_raw": "4L of Addahole (Near Gundya) to Bantwal Cross section (Pkg-02) from Design Km 270.270 to Design Km 311.040 and from Design Km 314+080 to Design km 318+755 of NH-75 (Old NH-48)",
+    "corridor_name": "4L of Addahole (Near Gundya) to Bantwal Cross section (Pkg-02) from Design Km 270.270 to Design Km 311.040 and from Design Km 314+080 to Design km 318+755 of NH-75 (Old NH-48)",
+    "nh_number": "NH-75",
+    "nh_numbers": [
+      "NH-75"
+    ],
+    "total_length_km": 45.0,
+    "chainage_start_km": 270.27,
+    "chainage_end_km": 311.04,
+    "lanes_raw": "4L",
+    "mode_raw": "EPC",
+    "concessionaire_or_contractor": null,
+    "dpr_name": "M/s Theme Engineering Services Pvt Ltd",
+    "entity_role": "dpr_consultant",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "BAL20-159-2020-06-26",
+    "sr_no_source": 159,
+    "source_document": "04BFAmay.pdf",
+    "source_pdf_filename": "04BFAmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Balance For Award",
+    "project_name_raw": "4L of Channarayapatna Bypass and Hassan Bypass with structures in Devihalli - Hassan section",
+    "corridor_name": "4L of Channarayapatna Bypass and Hassan Bypass with structures in Devihalli - Hassan section",
+    "nh_number": "NH-75",
+    "nh_numbers": [
+      "NH-75"
+    ],
+    "total_length_km": 19.0,
+    "chainage_start_km": null,
+    "chainage_end_km": null,
+    "lanes_raw": "4L",
+    "mode_raw": "EPC",
+    "concessionaire_or_contractor": null,
+    "dpr_name": "MSV International Inc.",
+    "entity_role": "dpr_consultant",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "BAL20-200-2020-06-26",
+    "sr_no_source": 200,
+    "source_document": "04BFAmay.pdf",
+    "source_pdf_filename": "04BFAmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Balance For Award",
+    "project_name_raw": "Aurad - Bidar Km 0.00 to Km 45.878",
+    "corridor_name": "Aurad - Bidar Km 0.00 to Km 45.878",
+    "nh_number": "NH-161A",
+    "nh_numbers": [
+      "NH-161A"
+    ],
+    "total_length_km": 46.0,
+    "chainage_start_km": 0.0,
+    "chainage_end_km": 45.878,
+    "lanes_raw": "2L PS",
+    "mode_raw": "EPC",
+    "concessionaire_or_contractor": null,
+    "dpr_name": "Louis Berger Group Inc.",
+    "entity_role": "dpr_consultant",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "BAL20-215-2020-06-26",
+    "sr_no_source": 215,
+    "source_document": "04BFAmay.pdf",
+    "source_pdf_filename": "04BFAmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Balance For Award",
+    "project_name_raw": "Road connectivity from Kasarkoda side of Honavar Port to NH-66 at Km 195.5",
+    "corridor_name": "Road connectivity from Kasarkoda side of Honavar Port to NH-66 at Km 195.5",
+    "nh_number": "NH-66",
+    "nh_numbers": [
+      "NH-66"
+    ],
+    "total_length_km": 4.0,
+    "chainage_start_km": null,
+    "chainage_end_km": null,
+    "lanes_raw": "4L",
+    "mode_raw": "EPC",
+    "concessionaire_or_contractor": null,
+    "dpr_name": "ICT Pvt Ltd",
+    "entity_role": "dpr_consultant",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  },
+  {
+    "snapshot_key": "BAL20-257-2020-06-26",
+    "sr_no_source": 257,
+    "source_document": "04BFAmay.pdf",
+    "source_pdf_filename": "04BFAmay.pdf",
+    "source_pdf_report_date": "2020-06-26",
+    "snapshot_date": "2020-06-26",
+    "status": "Balance For Award",
+    "project_name_raw": "4L of Sannur to Bikarnakatte section from Km 691.350 to Km 736.362 of NH-169 Karkala - Mangalore (Package-III)",
+    "corridor_name": "4L of Sannur to Bikarnakatte section from Km 691.350 to Km 736.362 of NH-169 Karkala - Mangalore (Package-III)",
+    "nh_number": "NH-169",
+    "nh_numbers": [
+      "NH-169"
+    ],
+    "total_length_km": 46.0,
+    "chainage_start_km": 691.35,
+    "chainage_end_km": 736.362,
+    "lanes_raw": "4L",
+    "mode_raw": "TBD",
+    "concessionaire_or_contractor": null,
+    "dpr_name": "M/s feedback Infra Pvt Ltd",
+    "entity_role": "dpr_consultant",
+    "state_raw": "Karnataka",
+    "states": [
+      "Karnataka"
+    ]
+  }
+]
