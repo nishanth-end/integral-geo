@@ -40,7 +40,7 @@ Not yet functional as a public tool. Currently a data pipeline in progress.
 - **Agency:** NHAI (National Highways Authority of India) projects only.
 - **Not covering (yet):** state highways, PWD roads, or private toll
   operators outside NHAI-awarded contracts.
-- **Source documents:** NHAI's three standard project-status PDFs —
+- **Source documents:** NHAI's three standard project-status PDFs,
   *Under Implementation*, *Awarded but not Appointed*, and *Completed*.
 
 Scope will expand only after the Karnataka MVP is stable and genuinely
@@ -48,13 +48,13 @@ useful — see [Contributing](#contributing).
 
 ## Data sources
 
-- [NHAI](https://nhai.gov.in) — Under Implementation / Awarded / Completed
+- [NHAI](https://nhai.gov.in): Under Implementation / Awarded / Completed
   project status PDFs
-- [NHAI Data Lake](https://datalakeg.nhai.gov.in) — project GIS/status
+- [NHAI Data Lake](https://datalakeg.nhai.gov.in): project GIS/status
   dashboard
-- [Central Public Procurement Portal](https://eprocure.gov.in) — tender
+- [Central Public Procurement Portal](https://eprocure.gov.in): tender
   award documents
-- RTI responses — for chief engineer / project-in-charge data (not yet
+- RTI responses, for chief engineer / project-in-charge data (not yet
   collected)
 
 Every dataset in this repo is traceable back to its source document —
@@ -96,17 +96,17 @@ nhai-project/
 
 - **Python** — parsing, data cleaning (`pdfplumber`, `re`)
 - **SQLite** — storage, file-based, no server required for an MVP this size
-- **Leaflet / Mapbox** — map rendering (planned)
+- **Leaflet** — map rendering (planned)
 - Parsing logic developed with local LLM assistance (Ollama, Qwen /
   Gemma) for iteration, verified independently against real source data
-  before being trusted — every parsed field has been checked by hand
+  before being trusted, every parsed field has been checked by hand
   against the original PDF text, not accepted on a model's word alone.
 
 ## License
 
-- **Code** is licensed under the [GNU General Public License v3.0](LICENSE) —
+- **Code** is licensed under the [GNU General Public License v3.0](LICENSE),
   any redistributed modification must remain open source.
-- **Compiled dataset** is licensed separately — see [DATA_LICENSE](DATA_LICENSE).
+- **Compiled dataset** is licensed separately, see [DATA_LICENSE](DATA_LICENSE).
   Code and data licenses are kept distinct because GPL is written for
   software, not databases.
 - Third-party source data (NHAI PDFs, government datasets) remains
@@ -126,6 +126,6 @@ engineer/accountability data collection via RTI.
 This project prioritizes traceability over completeness. Where source
 data is ambiguous, garbled, or incomplete (e.g. malformed NH numbers,
 missing chainage information), fields are left as `null` rather than
-guessed — a missing value is preferable to a confidently wrong one on a
+guessed, a missing value is preferable to a confidently wrong one on a
 public accountability tool. Every parsed field can be traced back to its
 source document and, eventually, the specific source row.
